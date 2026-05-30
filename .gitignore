@@ -1,0 +1,64 @@
+# === PYTHON ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.pytest_cache/
+.mypy_cache/
+
+# === NODE/REACT ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+build/
+dist/
+.next/
+out/
+*.local
+
+# === ENV & SECRETS ===
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets.json
+
+# === IDE & OS ===
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# === DATA & MODELS (optionnel) ===
+# Garde les petits fichiers, ignore les gros
+*.pkl
+*.joblib
+models/*.pkl
+visualizations/*.png
+temp_data.csv
+*.csv
+!data/.gitkeep
+
+# === LOGS ===
+logs/
+*.log
